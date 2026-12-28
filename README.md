@@ -7,6 +7,8 @@ Les noms techniques (`breizh-eco-jeu`, `bzh.breizh-eco.living-business`, préfix
 > Le dirigeant voit son activité, comprend ce qui demande son attention, consulte les preuves et agit sous contrôle.
 > Le jeu ne remplace ni CRM, ni ERP, ni comptabilité. Il n'invente jamais une donnée.
 
+[Découvrir Living Business](https://reseau.breizhcosystem.com/living-business) · [Consulter les guides et simulateurs gratuits pour les artisans](https://reseau.breizhcosystem.com/guides)
+
 ## Logiciel libre
 
 Living Business est un logiciel libre, distribué sous la **licence publique générale GNU Affero, version 3** (GNU AGPL v3, identifiant `AGPL-3.0-only`).
