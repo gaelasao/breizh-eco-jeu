@@ -1,13 +1,14 @@
 # Living Business par Breizhcosystem
 
-Monde privé et vivant de l'entreprise. **Logiciel libre (GNU AGPL version 3), gratuit, auto-hébergeable, utilisable sans le réseau.**
-Édité par **Breizhcosystem**. Le réseau Breizhcosystem (payant, facultatif) est un service distinct : son code n'est pas dans ce dépôt, et le jeu fonctionne sans lui.
-Les noms techniques (`breizh-eco-jeu`, `bzh.breizh-eco.living-business`, préfixe `lb-`) viennent d'un ancien nom du projet ; ils restent inchangés, car ils servent aux installations existantes.
+Living Business est un logiciel de gestion pour les artisans et les TPE, qui se joue : devis, chantiers, stock, planning et équipe apparaissent sur une carte 3D de l’entreprise. Il est édité en Bretagne par Breizhcosystem.
 
-> Le dirigeant voit son activité, comprend ce qui demande son attention, consulte les preuves et agit sous contrôle.
-> Le jeu ne remplace ni CRM, ni ERP, ni comptabilité. Il n'invente jamais une donnée.
+**Pour l’utiliser : [Living Business en ligne](https://reseau.breizhcosystem.com/living-business).** Il s’ouvre dans le navigateur, sans installation. La partie gratuite couvre la carte, les fiches des clients et de l’équipe, les tâches, les documents et un premier chantier complet, du devis à la marge. Les chantiers suivants, le planning et les stocks font partie de l’abonnement : 29 € HT par mois et par entreprise pendant la phase bêta.
 
-[Découvrir Living Business](https://reseau.breizhcosystem.com/living-business) · [Consulter les guides et simulateurs gratuits pour les artisans](https://reseau.breizhcosystem.com/guides)
+**Ce dépôt** contient la version publique de novembre 2026 (0.12.27), sous licence GNU AGPL version 3. Elle reste libre de lecture, d’usage et de modification, mais elle n’est plus mise à jour ici et ne contient pas les fonctions ajoutées depuis au service en ligne.
+
+[Découvrir Living Business](https://reseau.breizhcosystem.com/living-business) · [Tarifs](https://reseau.breizhcosystem.com/premium) · [Guides et simulateurs gratuits pour les artisans](https://reseau.breizhcosystem.com/guides)
+
+Les noms techniques (`breizh-eco-jeu`, `bzh.breizh-eco.living-business`, préfixe `lb-`) viennent d’un ancien nom du projet ; ils restent inchangés, car ils servent aux installations existantes.
 
 ## Logiciel libre
 
@@ -23,10 +24,6 @@ Living Business est un logiciel libre, distribué sous la **licence publique gé
 Copyright (C) 2026 Breizhcosystem. Sauf mention contraire (composants tiers), tout ce dépôt est publié sous cette licence : code, essais, textes, documentation, illustrations.
 
 **Le code source dans le jeu.** Toute personne qui utilise le jeu y trouve le lien « Code source (AGPL v3) » : au pied des écrans d'entrée, dans l'Aide, dans Réglages › À propos et sur la page « Licences et crédits ». Il mène à ce dépôt. Si vous mettez en ligne ou diffusez une version modifiée, mettez-y l'adresse du code source de **votre** version (`CODE_SOURCE` dans `src/passerelle/licence.ts` et dans `web/app.js`, lien de `web/licences.html`, adresse de `NOTICE.md`) : c'est ce que demande l'article 13 de la licence.
-
-### Télécharger
-
-Paquets prêts à l'emploi pour Mac, Windows et Linux (Node.js inclus, rien d'autre à installer) : https://reseau.breizhcosystem.com/telecharger. Seule cette page garantit qu'un paquet vient de l'éditeur ; son intégrité se vérifie avec `SHA256SUMS.txt` et sa signature. Le détail est plus bas : « Installer chez une entreprise ».
 
 ### Lancer depuis les sources
 
@@ -89,7 +86,7 @@ chez nous, pas de télémétrie, aucune donnée de l'entreprise envoyée (canal 
 
 Un paquet par système, avec **Node.js officiel inclus** (vérifié par SHA-256) : l'entreprise n'installe rien.
 
-1. Télécharger `living-business-<version>-<système>.zip` (Mac Apple ou Intel, Windows, Linux) sur https://reseau.breizhcosystem.com/telecharger et le décompresser où elle veut.
+1. Fabriquer le paquet `living-business-<version>-<système>.zip` depuis les sources (`npm run paquets`, voir « Fabrication d’une publication » plus bas) et le décompresser où elle veut. Aucun paquet tout prêt n’est proposé au téléchargement.
 2. Double-cliquer sur **Living Business** : le navigateur s'ouvre sur l'écran de création de l'entreprise.
 3. Laisser la petite fenêtre de texte ouverte pendant l'utilisation ; la fermer arrête le jeu. Un 2e double-clic rouvre le navigateur (une seule instance).
 
