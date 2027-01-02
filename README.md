@@ -2,7 +2,7 @@
 
 Living Business est un logiciel de gestion pour les artisans et les TPE, qui se joue : devis, chantiers, stock, planning et équipe apparaissent sur une carte 3D de l’entreprise. Il est édité en Bretagne par Breizhcosystem.
 
-**Pour l’utiliser : [Living Business en ligne](https://reseau.breizhcosystem.com/living-business).** Il s’ouvre dans le navigateur, sans installation. La partie gratuite couvre la carte, les fiches des clients et de l’équipe, les tâches, les documents et un premier chantier complet, du devis à la marge. Les chantiers suivants, le planning et les stocks font partie de l’abonnement : 29 € HT par mois et par entreprise pendant la phase bêta.
+**Pour l’utiliser : [Living Business en ligne](https://reseau.breizhcosystem.com/living-business).** Il s’ouvre dans le navigateur, sans installation. La partie gratuite couvre la carte, les fiches des clients et de l’équipe, les tâches, les documents et un premier chantier complet, du devis à la marge. Les chantiers suivants, le planning et les stocks font partie de l’abonnement : 29 € HT par mois et par entreprise pendant la phase bêta, puis 49 € HT.
 
 **Ce dépôt** contient la version publique de novembre 2026 (0.12.27), sous licence GNU AGPL version 3. Elle reste libre de lecture, d’usage et de modification, mais elle n’est plus mise à jour ici et ne contient pas les fonctions ajoutées depuis au service en ligne.
 
